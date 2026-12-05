@@ -187,6 +187,25 @@ export const works: Work[] = [
     image: "/arise-coffee.webp",
   },
   {
+    title: "SPARK GUILD 会員管理システム",
+    description:
+      "ARiSE COFFEE 店内ギルドの会員管理Webアプリ。メンバーはスマホで自分の登録証（ランク・コイン・バッジ・称号）を確認でき，店頭のQR読み取りでギルドコインを操作。店長用の管理画面からメンバー・クエスト・アイテムを管理。パスキー対応の招待制ログインで，GitHub Actionsでテスト・自動デプロイ",
+    tags: [
+      "TypeScript",
+      "React",
+      "Vite",
+      "Python",
+      "Flask",
+      "SQLAlchemy",
+      "MariaDB",
+      "WebAuthn",
+      "GitHub Actions",
+    ],
+    period: "2026年11月 -",
+    link: "https://xs995520.xsrv.jp/sparkguild/app/",
+    image: "/spark-guild.webp",
+  },
+  {
     title: "ポートフォリオサイト",
     description:
       "このサイト。経歴・プロジェクト・スキルなどをまとめた静的サイトで，GitHub Actionsでlint・型チェック・ビルドを行い，GitHub Pagesへ自動デプロイ",
