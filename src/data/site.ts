@@ -38,8 +38,13 @@ export const career: CareerItem[] = [
   },
   {
     org: "独立系IT企業 AI・データ分析事業部",
-    role: "退職予定",
+    role: "退職",
     period: "2024年4月 - 2026年10月",
+  },
+  {
+    org: "教育系企業 AI開発部門",
+    role: "フリーランス（業務委託）",
+    period: "2026年11月 -",
   },
 ];
 
