@@ -202,6 +202,8 @@ export const works: Work[] = [
       "GitHub Actions",
     ],
     period: "2026年11月 -",
+    link: "https://xs995520.xsrv.jp/sparkguild/app/",
+    image: "/spark-guild.webp",
   },
   {
     title: "ポートフォリオサイト",
